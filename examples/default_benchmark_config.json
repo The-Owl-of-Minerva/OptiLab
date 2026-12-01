@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "iterations": 300,
+  "condition": 20,
+  "penalty": 0.1,
+  "tolerance": 1e-07,
+  "samples": 250,
+  "dimensions": {
+    "quadratic": 2,
+    "ridge": 20,
+    "logistic": 20,
+    "lasso": 20,
+    "box": 8,
+    "simplex": 8
+  },
+  "rho": 1.0,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
