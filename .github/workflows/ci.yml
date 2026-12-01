@@ -1,0 +1,19 @@
+name: OptiLab CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install ".[benchmark]"
+      - run: python -m unittest discover -s tests -v
+      - run: optilab-benchmark --cases diabetes-lasso --seeds 7 --repeats 1 --iterations 300 --output results/ci
+      - run: python benchmark.py --problem simplex --iterations 500 --output results/ci-qp
