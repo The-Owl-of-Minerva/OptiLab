@@ -3,6 +3,3 @@ __pycache__/
 .venv/
 results/
 .env
-build/
-dist/
-*.egg-info/
