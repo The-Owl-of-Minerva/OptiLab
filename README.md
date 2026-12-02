@@ -2,20 +2,29 @@
 
 **An Interactive Numerical Optimization and Statistical Learning Workbench**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Optimizers](https://img.shields.io/badge/Optimizer%20catalog-42-445566) ![Objectives](https://img.shields.io/badge/Objective%20families-6-445566) ![Version](https://img.shields.io/badge/Version-0.3.0-445566)
-
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Optimizers](https://img.shields.io/badge/Optimizer%20catalog-42-445566)
+![Objectives](https://img.shields.io/badge/Objective%20families-6-445566)
+![Version](https://img.shields.io/badge/Version-0.3.0-445566)
 [![Streamlit App](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://optilab-owlofminvervva.streamlit.app/)
+
+---
 
 ## Live Demo
 
 **[Launch OptiLab on Streamlit Cloud](https://optilab-owlofminvervva.streamlit.app/)**
 
 Explore numerical optimization algorithms, configure mathematical problems, compare convergence performance, and visualize experimental results directly in your browser. No local installation is required.
+
+## Overview
+
 OptiLab is a Python-based scientific computing framework for implementing, evaluating, and visualizing numerical optimization algorithms. It connects mathematical optimization with statistical learning through controlled numerical experiments, interactive problem configuration, and reproducible convergence analysis.
 
 Rather than treating optimization as a black-box function call, OptiLab exposes the relationship between objective geometry, curvature, conditioning, regularization, constraints, and algorithmic behavior. Its interactive workbench makes it possible to examine both the final numerical solution and the path taken by competing algorithms. A unified experiment interface brings together first-order, adaptive, second-order, quasi-Newton, Krylov, coordinate, proximal, splitting, derivative-free, and constrained methods.
 
 The current release includes **42 selectable optimizer entries (31 native implementations or variants and 11 SciPy-backed methods)**, six families of convex objectives, a summary-first Streamlit dashboard, synthetic and public-data benchmarks, reference-solution checks, and automated numerical tests. Its intended scope is small and medium-sized research and educational experiments, not a replacement for industrial-scale mathematical programming solvers.
+
+---
 
 ## Contents
 
