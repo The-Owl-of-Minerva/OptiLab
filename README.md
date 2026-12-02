@@ -239,7 +239,9 @@ The dashboard can export selected or individual solutions, full comparison table
 
 For smooth unconstrained problems, stationarity corresponds to the gradient norm. For nonsmooth composite objectives, OptiLab uses a proximal gradient mapping:
 
-$$G_t(x)=\frac{x-\operatorname{prox}_{tg}(x-t\nabla f(x))}{t}.$$
+$$
+G_{t}(x)=\frac{x-\mathrm{prox}_{tg}(x-t\nabla f(x))}{t}.
+$$
 
 For box and simplex constraints, the proximal map is replaced by Euclidean projection onto the constraint set. The norm of this mapping is a first-order optimality diagnostic for the supported convex problems. Feasibility is checked separately using distance to the constraint projection.
 
