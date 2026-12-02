@@ -160,7 +160,10 @@ For L1 objectives, soft-thresholding implements the proximal map. FISTA uses Nes
 
 ### 3.1 Smooth unconstrained quadratic
 
-$$\min_x \; \frac12(x-x^*)^\top A(x-x^*), \qquad A\succ0$$
+$$
+\min_{x}\; \frac{1}{2}(x-x^{\ast})^{\top} A (x-x^{\ast}),
+\qquad A \succ 0
+$$
 
 The Hessian is constructed using a seeded random orthogonal basis and geometrically spaced positive eigenvalues. The dimension and condition number are configurable. The known minimizer is the all-ones vector; initialization is the all-minus-two vector. This problem isolates numerical behavior associated with curvature and ill-conditioning.
 
